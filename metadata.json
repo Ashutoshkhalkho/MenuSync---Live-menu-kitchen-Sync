@@ -1,0 +1,6 @@
+{
+  "name": "MenuSync Pro",
+  "description": "Precision restaurant management, live kitchen queue, table management, executive analytics, menu administration, and guest order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
